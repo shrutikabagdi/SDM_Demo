@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Assignment 1</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+
+        .container {
+            width: 320px;
+            padding: 20px;
+            border: 1px solid #b0c4de;
+            background-color: #f4f8fb;
+        }
+
+        .row {
+            margin-bottom: 12px;
+        }
+
+        label {
+            display: inline-block;
+            width: 50px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input {
+            width: 220px;
+            padding: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .buttons {
+            margin-top: 15px;
+        }
+
+        button {
+            padding: 5px 15px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form action="" method="GET">
+            <div class="row">
+                <label for="uid">UID: </label>
+                <input type="text" id="uid" name="uid">
+            </div>
+
+            <div class="row">
+                <label for="pwd">PWD: </label>
+                <input type="password" id="pwd" name="pwd">
+            </div>
+
+            <div class="buttons">
+                <button type="submit">LOGIN</button>
+                <button type="reset">CLEAR</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

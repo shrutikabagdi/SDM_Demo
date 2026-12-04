@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Assignment 2</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 500px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            text-align: left;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid #ccc;
+            vertical-align: middle;
+        }
+
+        input[type="text"] {
+            width: 95%;
+            padding: 4px;
+        }
+        
+        .buttons-row td {
+            text-align: center;
+        }
+
+        button {
+            padding: 5px 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table>
+            <tr>
+                <th colspan="2">Visitor Information</th>
+            </tr>
+
+            <tr>
+                <td><strong>Email Address: </strong></td>
+                <td><input type="text" name="email"></td>
+            </tr>
+
+            <tr>
+                <td><strong>Do you use Web for:</strong></td>
+                <td>
+                    <input type="checkbox" id="research" name="use" value="research">
+                    <label for="research">Research</label>
+
+                    <input type="checkbox" id="purchase" name="use" value="purchase">
+                    <label for="purchase">Purchase</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong> Occupation: </strong></td>
+
+                <td>
+                    <select name="occupation">
+                        <option value="" selected>(Select one)</option>
+                        <option value="student">Student</option>
+                        <option value="professional">Professional</option>
+                        <option value="other">Other</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>Want us to send you junk email?</strong></td>
+
+                <td>
+                    <input type="radio" id="yes" name="junk_email" value="absolutely">
+                    <label for="yes">Absolutely</label>
+
+                    <input type="radio" name="junk_email" id="no" value="no_way">
+                    <label for="no">No way, man</label>
+                </td>
+            </tr>
+
+            <tr class="button-row">
+                <td>
+                    <button type="submit">SUBMIT</button>
+                </td>
+
+                <td>
+                    <button type="reset">RESET</button>
+                </td>
+            </tr>
+        </table>
+    </form>  
+</body>
+</html>
