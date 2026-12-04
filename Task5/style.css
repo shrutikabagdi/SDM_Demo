@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+.box {
+    border: 2px solid #666;
+    padding: 30px;
+    width: fit-content;
+    background-color: #f9f9f9;
+}
+.box a {
+    display: block;
+    margin: 15px 0;
+    text-decoration: none;
+    color: #b22222;
+}
+.bg-color-link {
+    background-color: #a3c1ad;
+    padding: 2px 5px;
+    color: #000000;
+}
+.font-size-link {
+    font-size: 24px;
+    font-weight: bold;
+}
+.text-dec-link {
+    font-size: 12px;
+    font-weight: bold;
+}
+.font-family-link {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 18px;
+    font-weight: bold;
+}
+.color-link {
+    color: #d2b48c !important;
+    font-size: 16px;
+}
