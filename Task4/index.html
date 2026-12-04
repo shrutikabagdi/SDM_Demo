@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Assignment 4</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f4f4f4;
+        }
+
+        table {
+            width: 750px;
+            border-collapse: collapse;
+            background-color: #fff;
+            border: 1px solid #4a6fa5;
+        }
+
+        th {
+            background-color: #3b5998;
+            color: white;
+            text-align: left;
+            padding: 8px 12px;
+            font-size: 15px;
+        }
+
+        .sectio-header {
+            background-color: #5c7cfa;
+            color: white;
+            font-weight: bold;
+            padding: 6px 10px;
+        }
+
+        td {
+            padding: 8px 10px;
+            vertical-align: top;
+            font-size: 13px;
+        }
+
+        input[type="text"], input[type="email"], input [type = "password"] select, textarea {
+            width: 95%;
+            padding: 4px;
+            border: 1px solid #b0c0d0;
+            background-color: #f7f9fb;
+        }
+
+        textarea {
+            resize: vertical;
+            height: 60px;
+        }
+
+        .note {
+            font-size: 12px;
+            color: #333;
+            padding: 10px;
+            background-color: #eef2f7;
+            border-bottom:  1px solid #4a6fa5;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr>
+            <th colspan="4">Express Registration</th>
+        </tr>
+
+        <tr>
+            <td colspan="4" class="note"> Please note that all fields that have an asterisk (*) are required tp process your registration.</td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="section-header">Personal Details</td>
+            <td colspan="2" class="section-header">Address</td>
+        </tr>
+
+        <tr>
+            <td width="20%">Title:</td>
+            <td width="30%">
+                <input type="text" style="width: 100px;" placeholder="(Mr/Mrs/Miss)">
+            </td>
+
+            <td width="20%">Address *:</td>
+
+            <td width="30%">
+                <input type="text">
+            </td>
+        </tr>
+
+        <tr>
+            <td>First Name: </td>
+            <td><input type="text"></td>
+
+            <td>Address:</td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>Last Name *:</td>
+            <td><input type = "text"></td>
+
+            <td>Town *:</td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>Email Address *:</td>
+            <td><input type="email"></td>
+
+            <td>Country/State *:</td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>Telephone:</td>
+            <td><input type="text"></td>
+
+            <td>Country *:</td>
+            <td>
+                <select>
+                    <option>United States</option>
+                    <option>United Kingdom</option>
+                    <option>Canada</option>
+                    <option>India</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Cell Phone: </td>
+            <td><input type="text"></td>
+
+            <td>Postcode *:</td>
+            <td><input type="text" style="width: 100px;"></td>
+        </tr>
+
+        <tr>
+            <td>Comment</td>
+            <td><textarea></textarea></td>
+        </tr>
+
+        <tr>
+            <td>Feedback</td>
+            <td><input type="text" style="width: 200px;"></td>
+            <td>Hear us from?</td>
+            <td> 
+                <input type="checkbox" id="friend">
+                <label for="friend">Friend</label>
+
+                <input type="checkbox" id="site">
+                <label for="site">Site Owner</label> <br>
+
+                <input type="checkbox" id="search">
+                <label for="search">Search Engine</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="section-header">Security Details</td>
+        </tr>
+
+        <tr>
+            <td>Choose Password *:</td>
+            <td><input type="password"></td>
+            <td>Confirm Password *:</td>
+            <td><input type="password"></td>
+        </tr>
+    </table>
+    
+</body>
+</html>
